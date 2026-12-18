@@ -3,11 +3,11 @@ import { ExternalLink, Github, Trophy } from "lucide-react";
 
 const featuredProjects = [
   {
-    name: "Mochi",
-    desc: "AI Virtual Companion",
-    live: "https://souradiproychowdhury-cpu.github.io/mochi/",
-    github: "https://github.com/souradiproychowdhury-cpu/mochi",
-    tags: ["Claude AI", "Voice", "Camera"],
+    name: "Luffy",
+    desc: "Interactive Voice AI Assistant",
+    live: "https://souradiproychowdhury-cpu.github.io/luffyassistent......../",
+    github: "https://github.com/souradiproychowdhury-cpu/luffyassistent........",
+    tags: ["Voice AI", "Camera", "Utilities"],
     color: "from-purple-500/20 to-indigo-500/20",
   },
   {

@@ -13,12 +13,12 @@ export const CareerTimeline = () => {
     },
     {
       year: "2025 — Present",
-      title: "AI Project Streak: Questora, Wonder, Mochi, GestureAI & VitaSense",
+      title: "AI Project Streak: Questora, Wonder, Luffy, GestureAI & VitaSense",
       subtitle: "Personal Projects",
       description: (
         <div>
           <p className="leading-relaxed">
-            Developed and deployed major AI-powered projects: Questora (modular AI research engine with Google Search Grounding & Gemini/GPT-4 reasoning), Wonder (autonomous AI travel itinerary & smart budget planner), Mochi (an animated AI virtual companion with voice interaction and Claude AI), GestureAI/MotionMind (3D gesture control meets AI Q&A), and VitaSense (full-stack healthcare platform with Groq/Llama AI). Each project ships with live deployments and public GitHub repos.
+            Developed and deployed major AI-powered projects: Questora (modular AI research engine with Google Search Grounding & Gemini/GPT-4 reasoning), Wonder (autonomous AI travel itinerary & smart budget planner), Luffy (an interactive, voice-controlled personal assistant with an animated companion interface, AI-powered camera analysis, navigation, weather, news, music & emergency assistance), GestureAI/MotionMind (3D gesture control meets AI Q&A), and VitaSense (full-stack healthcare platform with Groq/Llama AI). Each project ships with live deployments and public GitHub repos.
           </p>
           <div className="flex flex-wrap items-center gap-2 mt-3 pt-2 border-t border-border/30">
             <a
@@ -40,12 +40,12 @@ export const CareerTimeline = () => {
               <ExternalLink className="w-3 h-3" />
             </a>
             <a
-              href="https://souradiproychowdhury-cpu.github.io/mochi/"
+              href="https://souradiproychowdhury-cpu.github.io/luffyassistent......../"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold text-purple-300 bg-purple-950/70 border border-purple-500/40 hover:bg-purple-600 hover:text-white transition-all shadow-sm"
             >
-              <span>Mochi Live</span>
+              <span>Luffy Live</span>
               <ExternalLink className="w-3 h-3" />
             </a>
             <a
